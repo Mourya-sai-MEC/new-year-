@@ -1,0 +1,12 @@
+@import "tailwindcss";
+body{margin:0;background:#1d2a44;color:#fff4d6;font-family:'Pixelify Sans',monospace}
+input,textarea{width:100%;background:#fff4d6;color:#2b1d12;padding:.5rem;border:3px solid #6b4423}
+button{background:#4f8a3c;border:3px solid;border-color:#86c06c #2f5524 #2f5524 #86c06c;padding:.45rem .9rem;cursor:pointer}
+button:disabled{opacity:.5}
+button{min-height:44px;touch-action:manipulation}
+:focus-visible{outline:3px solid #ffd45e;outline-offset:2px}
+.touch-none{-webkit-touch-callout:none;-webkit-user-select:none}
+.bar{top:calc(.5rem + env(safe-area-inset-top))}
+.joy{bottom:calc(1.5rem + env(safe-area-inset-bottom))}
+.end{bottom:calc(1.5rem + env(safe-area-inset-bottom))}
+@media (hover:hover) and (pointer:fine){.joy{display:none}}
